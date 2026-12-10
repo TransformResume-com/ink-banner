@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ink-banner?ref=github)
 
-![Ink Banner template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c80-9b55-7758-8ac6-1fac0117954b/1796850212836.webp)
+![Ink Banner](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c80-9b55-7758-8ac6-1fac0117954b/1796850212836.webp)
 
 [Download the sample PDF](ink-banner.pdf)
 
